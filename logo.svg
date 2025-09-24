@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 180" role="img" aria-label="oquefazeremsuzano — logotipo">
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#10b981"/>
+    </linearGradient>
+    <style>
+      .word { font: 800 48px/1.1 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Inter,sans-serif; letter-spacing: .2px; }
+      .sub  { font: 500 22px/1 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Inter,sans-serif; letter-spacing: .4px; }
+      .muted{ fill: #6b7280; }
+      .pin-shadow { filter: drop-shadow(0 4px 10px rgba(0,0,0,.25)); }
+      @media (prefers-color-scheme: light) {
+        .muted{ fill: #4b5563; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left icon: map pin inside soft rounded badge -->
+  <g class="pin-shadow">
+    <rect x="8" y="8" width="164" height="164" rx="28" fill="url(#grad)"/>
+    <g transform="translate(90,92)">
+      <path d="M0-42c-13 0-24 9.8-24 24.5 0 18.2 24 44 24 44s24-25.8 24-44C24-32.2 13-42 0-42Zm0 33.5c-5.7 0-10.3-4.6-10.3-10.3S-5.7-29 0-29s10.3 4.6 10.3 10.3S5.7-8.5 0-8.5Z" fill="#fff"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(200,66)">
+    <text class="word" x="0" y="0" fill="url(#grad)">oquefazer</text>
+    <text class="word" x="0" y="56" fill="#111827">emsuzano</text>
+    <text class="sub muted" x="0" y="92">guia de lugares grátis, pagos, de dia e à noite</text>
+  </g>
+</svg>
